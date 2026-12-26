@@ -13,7 +13,7 @@ import java.util.List;
 
 public class MemoryDemo {
     static void main() throws IOException {
-        String ana = "Ana\t30\t-\tR&D\tMasters\tFemale\n";
+        String ana = "Anaa\t30\t-\tR&D\tMasters\tFemale\n";
         String luis = "Luis\t40\t-\tSales\tMasters\tMale\n";
         String first = summaryOf("header\n" + ana + luis);
         String reordered = summaryOf("header\n" + luis + ana);
