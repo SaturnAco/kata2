@@ -1,16 +1,17 @@
 package software.ulpgc.katas;
 
+import java.io.File;
+import java.io.FileInputStream;
+import java.io.IOException;
+import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
 
 public class Main {
-    static void main() {
-        String s = "¡Viva España!";
-        byte[] utf = s.getBytes();
-        byte[] iso = s.getBytes(StandardCharsets.ISO_8859_1);
-
-        System.out.println(new String(utf));
-        System.out.println(new String(utf, StandardCharsets.ISO_8859_1));
-        System.out.println(new String(iso));
-        System.out.println(new String(iso, StandardCharsets.ISO_8859_1));
+    static void main() throws IOException {
+        File file = new File("document.legacy.txt");
+        try (InputStream is = new FileInputStream(file)) {
+            byte[] b = is.readAllBytes();
+            System.out.println(new String(b, StandardCharsets.ISO_8859_1));
+        }
     }
 }
