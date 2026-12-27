@@ -62,10 +62,3 @@ Trabajo en `develop` e integración en `main` con merge `--no-ff`.
 | 3 | Versión final, grabada en vídeo |
 
 Los commits llevan el prefijo `Rep 1:`, `Rep 2:` o `Rep 3:`.
-
-## Verificación manual
-
-- [ ] Fichero correcto: `Male: 16`, `Female: 8`, `Unknown: 1`.
-- [ ] URL: mismo resumen que con fichero.
-- [ ] Salida en consola y en `summary.txt`.
-- [ ] `MemoryDemo`: mismo resumen al reordenar las filas (`true`).
